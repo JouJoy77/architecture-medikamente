@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="medikamente-migration-ishikawa" name="Потенциальные причины">
+    <mxGraphModel dx="1750" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Узкие места при миграции &quot;Медикаменте&quot;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=middle;fontSize=37;fontColor=#17354C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="46" width="1756" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Диаграмма Исикавы. Причины задержек и перебоев" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=middle;fontSize=18;fontColor=#526B7E;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="68" y="105" width="1756" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="header-rule" value="" style="shape=rectangle;fillColor=#DCE6ED;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="68" y="146" width="1786" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="effect" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#FFFFFF;line-height:1.28;&quot;&gt;&lt;div style=&quot;font-size:14px;font-weight:bold;color:#BDDFEA;&quot;&gt;Последствие&lt;/div&gt;&lt;div style=&quot;font-size:30px;font-weight:bold;margin-top:12px;&quot;&gt;Замедление записи&lt;br&gt;на приём и перебои&lt;br&gt;обслуживания&lt;br&gt;при миграции&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=17;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=25;spacingRight=22;fillColor=#103A55;strokeColor=#103A55;fontColor=#FFFFFF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1508" y="427" width="346" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="spine" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#274E64;strokeWidth=3.4;endArrow=blockThin;endFill=1;endSize=13;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="effect">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="72" y="543" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="category-1" value="Данные и хранилища" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=18;spacingRight=16;fillColor=#EAF2F6;strokeColor=#6A90A3;strokeWidth=1.2;fontFamily=Arial;fontColor=#1E4158;fontSize=23;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="170" width="400" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bone-1" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#5A8296;strokeWidth=2.2;endArrow=none;exitX=0.6875;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" source="category-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="543" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause-R01" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="299" as="sourcePoint" />
+            <mxPoint x="373.6" y="299" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R01" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R01&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Дубли и неполные&lt;br&gt;строки Excel&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="246" width="254" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R02" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="381" as="sourcePoint" />
+            <mxPoint x="407.0" y="381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R02" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R02&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Неоднозначная привязка&lt;br&gt;пациента&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="328" width="287" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R03" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="463" as="sourcePoint" />
+            <mxPoint x="440.4" y="463" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R03" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R03&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Импорт перегружает&lt;br&gt;общий диск&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="410" width="320" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="category-2" value="Инфраструктура" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=18;spacingRight=16;fillColor=#EAF2F6;strokeColor=#6A90A3;strokeWidth=1.2;fontFamily=Arial;fontColor=#1E4158;fontSize=23;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="528" y="170" width="400" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bone-2" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#5A8296;strokeWidth=2.2;endArrow=none;exitX=0.6875;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" source="category-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="933" y="543" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause-R04" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="299" as="sourcePoint" />
+            <mxPoint x="833.6" y="299" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R04" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R04&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Один сервер для&lt;br&gt;файлов и AD/DNS&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="246" width="254" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R05" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="381" as="sourcePoint" />
+            <mxPoint x="867.0" y="381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R05" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R05&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Сеть филиалов не&lt;br&gt;проверена под нагрузкой&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="328" width="287" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R06" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="463" as="sourcePoint" />
+            <mxPoint x="900.4" y="463" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R06" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R06&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Нехватка дискового ресурса&lt;br&gt;PostgreSQL&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="410" width="320" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="category-3" value="Приложение" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=18;spacingRight=16;fillColor=#EAF2F6;strokeColor=#6A90A3;strokeWidth=1.2;fontFamily=Arial;fontColor=#1E4158;fontSize=23;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="988" y="170" width="400" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bone-3" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#5A8296;strokeWidth=2.2;endArrow=none;exitX=0.6875;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" source="category-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1393" y="543" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause-R07" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="299" as="sourcePoint" />
+            <mxPoint x="1293.6" y="299" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R07" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R07&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Конкуренция за слот&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="246" width="254" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R08" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="381" as="sourcePoint" />
+            <mxPoint x="1327.0" y="381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R08" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R08&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Запросы замедляются&lt;br&gt;при росте данных&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="328" width="287" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R09" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="463" as="sourcePoint" />
+            <mxPoint x="1360.4" y="463" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R09" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R09&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Фоновые задачи&lt;br&gt;конкурируют с записью&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="410" width="320" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="category-4" value="Интеграции" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=18;spacingRight=16;fillColor=#EAF2F6;strokeColor=#6A90A3;strokeWidth=1.2;fontFamily=Arial;fontColor=#1E4158;fontSize=23;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="864" width="400" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bone-4" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#5A8296;strokeWidth=2.2;endArrow=none;exitX=0.6875;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" source="category-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="543" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause-R10" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="628" as="sourcePoint" />
+            <mxPoint x="438.6" y="628" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R10" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R10&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Сбой ККМ и обменов 1С&lt;br&gt;при смене сети&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="575" width="340" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R11" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="710" as="sourcePoint" />
+            <mxPoint x="405.4" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R11" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R11&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Вход сотрудников зависит&lt;br&gt;от AD/DNS&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="657" width="307" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R12" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85" y="792" as="sourcePoint" />
+            <mxPoint x="372.2" y="792" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R12" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R12&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Повторы результатов&lt;br&gt;лаборатории при сбое связи&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="739" width="274" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="category-5" value="Процессы и переключение" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=18;spacingRight=16;fillColor=#EAF2F6;strokeColor=#6A90A3;strokeWidth=1.2;fontFamily=Arial;fontColor=#1E4158;fontSize=23;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="528" y="864" width="400" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bone-5" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#5A8296;strokeWidth=2.2;endArrow=none;exitX=0.6875;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" source="category-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="933" y="543" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause-R13" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="628" as="sourcePoint" />
+            <mxPoint x="898.6" y="628" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R13" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R13&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Два рабочих расписания&lt;br&gt;одного врача&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="575" width="340" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R14" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="710" as="sourcePoint" />
+            <mxPoint x="865.4" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R14" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R14&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Потеря изменений&lt;br&gt;при откате&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="657" width="307" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R15" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="792" as="sourcePoint" />
+            <mxPoint x="832.2" y="792" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R15" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R15&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Переключение без&lt;br&gt;критериев готовности&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="739" width="274" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="category-6" value="Команда и наблюдаемость" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=18;spacingRight=16;fillColor=#EAF2F6;strokeColor=#6A90A3;strokeWidth=1.2;fontFamily=Arial;fontColor=#1E4158;fontSize=23;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="988" y="864" width="400" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bone-6" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#5A8296;strokeWidth=2.2;endArrow=none;exitX=0.6875;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" source="category-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1393" y="543" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause-R16" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="628" as="sourcePoint" />
+            <mxPoint x="1358.6" y="628" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R16" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R16&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Мало метрик и трассировки&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="575" width="340" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R17" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="710" as="sourcePoint" />
+            <mxPoint x="1325.4" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R17" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R17&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Поддержка зависит&lt;br&gt;от отдельных сотрудников&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="657" width="307" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="cause-R18" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;startArrow=none;html=1;strokeColor=#7E9DAE;strokeWidth=1.6;endArrow=none;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1005" y="792" as="sourcePoint" />
+            <mxPoint x="1292.2" y="792" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label-R18" value="&lt;table style=&quot;border-collapse:collapse;font-family:Arial,sans-serif;font-size:19px;line-height:1.22;&quot;&gt;&lt;tr&gt;&lt;td style=&quot;vertical-align:top;padding:0 10px 0 0;font-weight:bold;color:#275F71;&quot;&gt;R18&lt;/td&gt;&lt;td style=&quot;vertical-align:top;padding:0;color:#253C50;&quot;&gt;Восстановление&lt;br&gt;не отрепетировано&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=bottom;fontSize=19;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="739" width="274" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-rule" value="" style="shape=rectangle;fillColor=#DCE6ED;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="68" y="959" width="1786" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="R01-R18 · Идентификаторы причин в отчёте Task4" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;align=left;verticalAlign=middle;fontSize=17;fontColor=#526B7E;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="68" y="976" width="1756" height="29" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
