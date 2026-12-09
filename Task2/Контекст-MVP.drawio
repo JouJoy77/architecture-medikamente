@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="medikamente-booking-mvp" name="Контекст MVP">
+    <mxGraphModel dx="1750" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Запись на приём в &quot;Медикаменте&quot;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=39;fontColor=#163247;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="49" width="1756" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="C4 · Контекст системы · MVP" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=18;fontColor=#526B7E;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="72" y="111" width="1743" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="header-rule" value="" style="shape=rectangle;fillColor=#DCE5EC;strokeColor=none;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="72" y="156" width="1774" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="people-heading" value="Пользователи системы" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#526B7E;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="72" y="173" width="285" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="neighbors-heading" value="Смежные системы" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#526B7E;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="173" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#133D3B;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#366560;&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Пациент&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Указывает контакт для связи по записи.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#EAF6F3;strokeColor=#5D928A;fontColor=#133D3B;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="72" y="216" width="285" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="reception" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#133D3B;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#366560;&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Сотрудник ресепшена&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Накануне приёма звонит пациенту по проверенному контакту.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#EAF6F3;strokeColor=#5D928A;fontColor=#133D3B;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="72" y="448" width="285" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#133D3B;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#366560;&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Медицинский специалист&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Получает напоминание в интерфейсе записи.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#EAF6F3;strokeColor=#5D928A;fontColor=#133D3B;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="72" y="680" width="285" height="134" as="geometry" />
+        </mxCell>
+      <mxCell id="booking" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#FFFFFF;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#BCDFED;&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:30px;font-weight:bold;margin:11px 0 7px;&quot;&gt;Система записи&lt;br&gt;&quot;Медикаменте&quot;&lt;/div&gt;&lt;div style=&quot;font-size:17px;line-height:1.32;&quot;&gt;&lt;div&gt;Веб-запись к специалисту, ведение расписания и управление приёмами.&lt;/div&gt;&lt;div style=&quot;margin-top:11px;&quot;&gt;Накануне ставит задачу ресепшену. Сотрудник звонит пациенту и отправляет напоминание врачу.&lt;/div&gt;&lt;div style=&quot;margin-top:11px;&quot;&gt;Доступ по роли и связи пользователя с записью.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=25;spacingRight=25;fillColor=#103A55;strokeColor=#103A55;fontColor=#FFFFFF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="350" width="343" height="335" as="geometry" />
+        </mxCell>
+        <mxCell id="identity" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#172D43;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#49647C;&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Сервис идентификации&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Отдельный вход пациентов. У сотрудников AD с MFA.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#F1F5F9;strokeColor=#8DA4B9;fontColor=#172D43;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="207" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="files" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#172D43;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#49647C;&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Файловый сервер клиники&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Содержит список пациентов и журналы врачей.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#F1F5F9;strokeColor=#8DA4B9;fontColor=#172D43;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="384" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#172D43;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#49647C;&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Аналитическая платформа&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Готовит недельную сводку по врачам пилота.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#F1F5F9;strokeColor=#8DA4B9;fontColor=#172D43;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="560" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#172D43;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#49647C;&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:23px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Аудит и мониторинг&lt;/div&gt;&lt;div style=&quot;font-size:16px;line-height:1.32;&quot;&gt;Хранит журнал и сообщает ИБ об отклонениях.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=17;spacingRight=17;fillColor=#F1F5F9;strokeColor=#8DA4B9;fontColor=#172D43;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="1208" y="736" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="analyst" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#133D3B;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#366560;&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Бизнес-аналитик&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.32;&quot;&gt;Анализирует загрузку и динамику записей.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=12;spacingRight=12;fillColor=#EAF6F3;strokeColor=#5D928A;fontColor=#133D3B;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="1674" y="560" width="172" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="security-officer" value="&lt;div style=&quot;font-family:Arial,sans-serif;color:#133D3B;line-height:1.24;&quot;&gt;&lt;div style=&quot;font-size:13px;font-weight:bold;color:#366560;&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:17px;font-weight:bold;margin:6px 0 7px;&quot;&gt;Сотрудник ИБ&lt;/div&gt;&lt;div style=&quot;font-size:13px;line-height:1.32;&quot;&gt;Разбирает подозрительные события.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=12;spacingRight=12;fillColor=#EAF6F3;strokeColor=#5D928A;fontColor=#133D3B;strokeWidth=1.4;" vertex="1" parent="1">
+          <mxGeometry x="1674" y="736" width="172" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-books" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Записывается на приём&lt;br&gt;и видит свои записи&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.15;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="patient" target="booking">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="reception-manages" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Ведёт записи и получает&lt;br&gt;задачи напоминаний&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.49;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="reception" target="booking">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="physician-checks" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Смотрит своё расписание&lt;br&gt;и уведомления&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.83;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="doctor" target="booking">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="authenticates" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Проверяет вход пациентов&lt;br&gt;и сотрудников&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.14;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="booking" target="identity">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="initial-import" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Передаёт профили, слоты&lt;br&gt;и записи для импорта&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.38;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="files" target="booking">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publishes-aggregates" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Передаёт проверенные&lt;br&gt;агрегаты записей&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.62;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="booking" target="analytics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="publishes-audit" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Передаёт метаданные&lt;br&gt;событий безопасности&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.86;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="booking" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="reads-metrics" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Читает&lt;br&gt;сводки BI&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="analyst" target="analytics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews-events" value="&lt;div style=&quot;padding:3px 6px;line-height:1.26;&quot;&gt;Читает аудит&lt;br&gt;и оповещения&lt;/div&gt;" style="edgeStyle=none;rounded=0;endArrow=blockThin;endSize=9;endFill=1;startArrow=none;html=1;jettySize=auto;strokeColor=#58768B;strokeWidth=1.8;fontColor=#263E52;fontFamily=Arial;fontSize=14;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="security-officer" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-panel" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#F7FAFC;strokeColor=#D9E5EE;strokeWidth=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="72" y="936" width="1774" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="Обозначения" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#263E52;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="94" y="950" width="151" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-marker-person" value="" style="rounded=1;arcSize=14;fillColor=#EAF6F3;strokeColor=#5D928A;strokeWidth=1.3;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="254" y="958" width="26" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-person" value="Человек" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="290" y="950" width="113" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-marker-focus" value="" style="rounded=1;arcSize=14;fillColor=#103A55;strokeColor=#103A55;strokeWidth=1.3;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="439" y="958" width="26" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-focus" value="Система в границах MVP" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="475" y="950" width="247" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-marker-system" value="" style="rounded=1;arcSize=14;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.3;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="780" y="958" width="26" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-system" value="Смежная система" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="816" y="950" width="190" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-key-relationship" value="" style="edgeStyle=none;endArrow=blockThin;endSize=7;endFill=1;strokeColor=#58768B;strokeWidth=1.8;html=1;connectable=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1052" y="968" as="sourcePoint" />
+            <mxPoint x="1090" y="968" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-text-edge" value="Действие пользователя или направление передачи данных" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;connectable=0;fontFamily=Arial;fontSize=16;fontColor=#31475A;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1102" y="950" width="620" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="medikamente-year-context" name="Через год">
+    <mxGraphModel dx="1720" dy="1040" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1780" pageHeight="1140" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" vertex="1" parent="1" value="Личный кабинет и системы клиники через год" style="text;html=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=Arial;fontSize=37;fontColor=#17354C;fontStyle=1;">
+          <mxGeometry as="geometry" x="52" y="30" width="1550" height="58" />
+        </mxCell>
+        <mxCell id="sub" vertex="1" parent="1" value="C4 · Контекст системы · Все филиалы" style="text;html=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#526B7E;fontStyle=1;">
+          <mxGeometry as="geometry" x="54" y="95" width="1600" height="28" />
+        </mxCell>
+        <mxCell id="core" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#FFFFFF;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система клиники&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Система обслуживания пациентов&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Порталы пациента и ресепшена, мобильное приложение.&lt;br&gt;&lt;br&gt;Запись, CRM, медицинские документы, напоминания и платёжный шлюз.&lt;br&gt;&lt;br&gt;Каждый запрос проверяется по роли, филиалу и связи с пациентом. Заказ лаборатории и операция банка имеют отдельные идентификаторы.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#103A55;strokeColor=#103A55;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="669" y="326" width="365" height="420" />
+        </mxCell>
+        <mxCell id="patient" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Пациент&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Пользуется порталом или мобильным приложением.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#EAF6F3;strokeColor=#5D928A;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="54" y="200" width="306" height="120" />
+        </mxCell>
+        <mxCell id="rel-patient" edge="1" parent="1" source="patient" target="core" value="Бронирует, подтверждает и отменяет.&lt;br&gt;Читает свои документы" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.08;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="reception" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Сотрудник ресепшена&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Ведёт расписание своих филиалов.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#EAF6F3;strokeColor=#5D928A;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="54" y="385" width="306" height="120" />
+        </mxCell>
+        <mxCell id="rel-reception" edge="1" parent="1" source="reception" target="core" value="Ведёт расписание, получает&lt;br&gt;уведомления об ответах" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.34;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="doctor" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Человек&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Медицинский специалист&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Оформляет заключения и направления.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#EAF6F3;strokeColor=#5D928A;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="54" y="570" width="306" height="120" />
+        </mxCell>
+        <mxCell id="rel-doctor" edge="1" parent="1" source="doctor" target="core" value="Ведёт назначенные приёмы&lt;br&gt;и видит результаты" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.66;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="catalog" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Каталог данных и политик&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Хранит теги, цели, схемы обмена и правила выпуска.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="54" y="755" width="306" height="120" />
+        </mxCell>
+        <mxCell id="rel-catalog" edge="1" parent="1" source="core" target="catalog" value="Получает правила доступа&lt;br&gt;и разрешённые поля" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.93;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="idp" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Сервис идентификации&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Раздельный вход пациентов и сотрудников.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="137" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-idp" edge="1" parent="1" source="core" target="idp" value="Проверяет подлинность сеанса" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.04;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="lab" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Медицинская лаборатория&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Принимает направления и возвращает результаты.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="252" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-lab" edge="1" parent="1" source="core" target="lab" value="Передаёт заказ, принимает&lt;br&gt;результат по ID заказа" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.19;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="bank" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Банк-эквайер&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Проводит оплату и возврат.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="367" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-bank" edge="1" parent="1" source="core" target="bank" value="Создаёт платёж и получает&lt;br&gt;проверенный статус" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.34;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="onec" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;1С и кассовый контур&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Регистрируют оплату и чек для сверки.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="482" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-onec" edge="1" parent="1" source="core" target="onec" value="Передаёт сумму и ID операции&lt;br&gt;для учёта и сверки" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="notify" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Push и телефония&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Доставляют уведомление или голосовой вызов.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="597" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-notify" edge="1" parent="1" source="core" target="notify" value="Запускает доставку, принимает&lt;br&gt;статус и ответ робота" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.66;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="audit" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Аудит и мониторинг&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Связывает события и оповещает дежурного.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="712" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-audit" edge="1" parent="1" source="core" target="audit" value="Отправляет события доступа&lt;br&gt;и срабатывания правил" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.81;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="lake" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Платформа аналитики&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Готовит витрины BI и наборы для обучения.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="1355" y="827" width="355" height="106" />
+        </mxCell>
+        <mxCell id="rel-lake" edge="1" parent="1" source="core" target="lake" value="Публикует разрешённые наборы&lt;br&gt;с тегами и версией" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.96;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="foot" vertex="1" parent="1" value="Стрелки подписаны со стороны инициатора взаимодействия. Ответы включены в подписи связей." style="text;html=1;align=left;verticalAlign=middle;spacing=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#526B7E;fontStyle=1;">
+          <mxGeometry as="geometry" x="54" y="1076" width="1640" height="40" />
+        </mxCell>
+        <mxCell id="ci" vertex="1" parent="1" value="&lt;div style=&quot;font-family:Arial;color:#17394B;line-height:1.24&quot;&gt;&lt;div style=&quot;font-size:13px&quot;&gt;Программная система&lt;/div&gt;&lt;div style=&quot;font-size:21px;font-weight:bold;margin:5px 0&quot;&gt;Система сборки (CI)&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Проверяет контракты и теги перед релизом. Ошибка блокирует выпуск.&lt;/div&gt;&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=17;spacingRight=16;fillColor=#F1F5F9;strokeColor=#8DA4B9;strokeWidth=1.5;">
+          <mxGeometry as="geometry" x="669" y="914" width="365" height="124" />
+        </mxCell>
+        <mxCell id="ci-policy" edge="1" parent="1" source="ci" target="catalog" value="Читает версию правил&lt;br&gt;для проверки сборки" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitPerimeter=0;entryPerimeter=0;exitX=0;exitY=0.4;entryX=1;entryY=0.83;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="ci-report" edge="1" parent="1" source="ci" target="audit" value="ID сборки, версия правила и итог проверки" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;strokeColor=#536E80;strokeWidth=1.6;fontFamily=Arial;fontSize=16;fontColor=#264457;labelBackgroundColor=#FFFFFF;exitPerimeter=0;entryPerimeter=0;exitX=1;exitY=0.57;entryX=1;entryY=0.55;">
+          <mxGeometry as="geometry" relative="1" x="-0.31">
+            <Array as="points">
+              <mxPoint x="1755" y="985" />
+              <mxPoint x="1755" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
